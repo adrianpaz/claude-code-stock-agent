@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "stock-agent": {
+      "command": "/Users/adrianpazucha/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/Users/adrianpazucha/Desktop/agent-finanse",
+        "run",
+        "python",
+        "-m",
+        "stock_agent.mcp_server.server"
+      ]
+    }
+  }
+}

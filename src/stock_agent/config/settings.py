@@ -1,0 +1,37 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).parent.parent.parent.parent
+CACHE_DIR = PROJECT_ROOT / "cache"
+
+# Cache TTLs (seconds)
+CACHE_TTL_INFO = 3600
+CACHE_TTL_HISTORY_DAILY = 3600
+CACHE_TTL_FINANCIALS = 86400
+CACHE_TTL_RECOMMENDATIONS = 43200
+CACHE_TTL_NEWS = 1800
+CACHE_TTL_UNIVERSE = 604800
+
+# Extended news (DuckDuckGo)
+CACHE_TTL_EXTENDED_NEWS = 3600    # 1 hour
+NEWS_MAX_RESULTS = 30
+NEWS_DEFAULT_TIMELIMIT = "m"      # "d"=day, "w"=week, "m"=month
+NEWS_DEFAULT_REGION = "wt-wt"     # global
+NEWS_SEARCH_TIMEOUT = 15          # seconds
+
+# Rate limiting
+API_DELAY_SECONDS = 0.1
+
+# Scanner defaults
+DEFAULT_MARKET = "sp500"
+DEFAULT_SCAN_LIMIT = 20
+MAX_SCAN_LIMIT = 50
+DEFAULT_HISTORY_PERIOD = "6mo"
+
+# Technical analysis defaults
+RSI_PERIOD = 14
+MACD_FAST = 12
+MACD_SLOW = 26
+MACD_SIGNAL = 9
+BOLLINGER_PERIOD = 20
+BOLLINGER_STD = 2.0
+ATR_PERIOD = 14
